@@ -1,0 +1,11 @@
+C:\Users\EES\source\repos\serverproject\serverproject\bin\Debug\serverproject.exe.config
+C:\Users\EES\source\repos\serverproject\serverproject\bin\Debug\serverproject.exe
+C:\Users\EES\source\repos\serverproject\serverproject\bin\Debug\serverproject.pdb
+C:\Users\EES\source\repos\serverproject\serverproject\obj\Debug\serverproject.csproj.AssemblyReference.cache
+C:\Users\EES\source\repos\serverproject\serverproject\obj\Debug\serverproject.Form1.resources
+C:\Users\EES\source\repos\serverproject\serverproject\obj\Debug\serverproject.Properties.Resources.resources
+C:\Users\EES\source\repos\serverproject\serverproject\obj\Debug\serverproject.csproj.GenerateResource.cache
+C:\Users\EES\source\repos\serverproject\serverproject\obj\Debug\serverproject.csproj.CoreCompileInputs.cache
+C:\Users\EES\source\repos\serverproject\serverproject\obj\Debug\serverproject.exe
+C:\Users\EES\source\repos\serverproject\serverproject\obj\Debug\serverproject.pdb
+C:\Users\EES\source\repos\serverproject\serverproject\obj\Debug\serverproject.exe.config
